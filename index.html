@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button Customizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Button Customizer</h1>
+      <div class="button-container">
+        <button class="button" id="button"></button>
+      </div>
+      <div class="content-container">
+        <div class="background-color-picker">
+          <label for="color-picker">Background Color</label>
+          <input type="color" id="background-color-picker" value="#000000" />
+        </div>
+        <div class="line"></div>
+        <div class="text">
+          <label for="text">Text</label>
+          <input
+            type="text"
+            id="text-input"
+            value=""
+            placeholder="Input content of button"
+          />
+        </div>
+        <div class="text-color-picker">
+          <label for="text-color-picker">Text Color</label>
+          <input type="color" id="text-color-picker" value="#000000" />
+        </div>
+        <div class="text-size-picker">
+          <label for="text-size-picker">Text Size</label>
+          <input
+            type="range"
+            id="text-size-picker"
+            min="1"
+            max="100"
+            value="16"
+          />
+        </div>
+        <div class="line"></div>
+        <div class="width-slider">
+          <label for="width-slider">Width</label>
+          <input
+            type="range"
+            id="width-slider"
+            min="120"
+            max="1000"
+            value="120"
+          />
+        </div>
+        <div class="height-slider">
+          <label for="height-slider">Height</label>
+          <input
+            type="range"
+            id="height-slider"
+            min="40"
+            max="500"
+            value="40"
+          />
+        </div>
+        <div class="border-radius-slider">
+          <label for="border-radius-slider">Radius</label>
+          <input
+            type="range"
+            id="border-radius-slider"
+            min="1"
+            max="100"
+            value="0"
+          />
+        </div>
+        <div class="line"></div>
+        <div class="border-width-slider">
+          <label for="border-width-slider">Border</label>
+          <input
+            type="range"
+            id="border-width-slider"
+            min="1"
+            max="100"
+            value="0"
+          />
+        </div>
+        <div class="border-color-picker">
+          <label for="border-color-picker">Border Color</label>
+          <input type="color" id="border-color-picker" value="#D2D2D2" />
+        </div>
+        <div class="line"></div>
+        <div class="shadow-slider">
+          <label for="shadow-slider">Shadow</label>
+          <input type="range" id="shadow-slider" min="1" max="100" value="0" />
+        </div>
+        <div class="shadow-color-picker">
+          <label for="shadow-color-picker">Shadow Color</label>
+          <input type="color" id="shadow-color-picker" value="#000000" />
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
